@@ -1,0 +1,514 @@
+/* 1024 - 1229 */
+@media screen and (max-width: 1439px) {
+
+  .main {
+    padding: 63px 15px 54px 15px;
+  }
+
+  .order {
+    padding: 44px 15px 60px 15px;
+  }
+
+  .footer {
+    padding: 36px 15px 31px 15px;
+  }
+}
+
+/* 1024 - 1199 */
+@media screen and (max-width: 1199px) {
+  .macaroons {
+    .macaroons__container {
+      .macaroons__items {
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+        gap: 0;
+
+        .macaroons__item {
+          margin-bottom: 136px;
+        }
+      }
+    }
+  }
+}
+
+/* 768 - 1023 */
+@media screen and (max-width: 1023px) {
+
+  .number {
+    opacity: 0;
+  }
+
+  .main {
+    position: relative;
+    padding-bottom: 420px;
+
+    .main__container {
+      .main__info {
+        .main__title {
+          margin-bottom: 74px;
+        }
+
+        .main__text {
+          max-width: 345px;
+          margin-bottom: 40px;
+        }
+      }
+
+      .main__image {
+        position: absolute;
+        right: 55px;
+        bottom: 62px;
+      }
+    }
+  }
+
+  .description {
+    .description__container {
+      flex-direction: column;
+      align-items: center;
+
+      .description__block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        .description__title {
+          margin-bottom: 60px;
+          text-align: center;
+        }
+
+        .description__text {
+          margin-bottom: 40px;
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  .adventures {
+    padding-bottom: 40px;
+
+    .adventures__container {
+      .adventures__items {
+        grid-template-columns: repeat(2, 1fr);
+        justify-items: center;
+        gap: 0;
+
+        .adventures__item {
+          text-align: center;
+          margin-bottom: 80px;
+
+          .adventures__number {
+            margin: 0 auto;
+          }
+
+          .adventures__name {
+            margin-top: 13px;
+          }
+        }
+      }
+    }
+  }
+
+  .macaroons {
+    padding-bottom: 40px;
+  }
+
+  .order {
+    .order__container {
+      justify-content: start;
+      position: relative;
+
+      .order__picture {
+        position: absolute;
+        right: 3px;
+        bottom: -100px;
+        margin-right: 0;
+      }
+
+      .order__info {
+        .strawberry {
+          .order__form_image {
+            position: absolute;
+            right: -300px;
+            top: 20%;
+          }
+        }
+      }
+    }
+  }
+
+
+  .footer {
+    padding: 76px 15px 59px 15px;
+
+    .footer__container {
+      .number {
+        opacity: 100;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 722px) {
+
+  .order {
+    .order__container {
+      .order__picture {
+        .order__strawberry_image {
+          left: 0;
+          top: 20px;
+        }
+      }
+
+      .order__info {
+        .strawberry {
+          .order__form_image {
+            right: -200px;
+          }
+        }
+      }
+    }
+  }
+
+  .main {
+    .main__container {
+      .main__image {
+        &::before {
+          width: 150px;
+          height: 150px;
+        }
+
+        &::after {
+          width: 150px;
+          height: 150px;
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .number {
+    display: none;
+  }
+
+  .main {
+    .main__container {
+      .main__info {
+        .main__action {
+          z-index: 2;
+        }
+      }
+
+      .main__image {
+        img {
+          width: 400px;
+        }
+      }
+    }
+  }
+
+}
+
+@media screen and (max-width: 622px) {
+
+  .main {
+    padding: 43px 3px;
+
+    .main__container {
+      flex-direction: column;
+      justify-content: center;
+
+      .main__info {
+        .main__title {
+          font-size: 32px;
+          color: rgb(255, 255, 255);
+          line-height: 1.25;
+          text-align: center;
+          margin-bottom: 40px;
+        }
+
+        .main__text {
+          font-size: 16px;
+          color: rgb(255, 255, 255);
+          line-height: 1.438;
+          text-align: center;
+          margin: 0 auto;
+          margin-bottom: 40px;
+        }
+
+        .main__action {
+          text-align: center;
+          margin-bottom: 38px;
+        }
+      }
+
+      .main__image {
+        position: static;
+
+        &::before {
+          top: 70%;
+          width: 100px;
+          height: 100px;
+          left: 250px
+        }
+
+        &::after {
+          top: 70%;
+          width: 100px;
+          height: 100px;
+          left: 250px
+        }
+
+        img {
+          width: 250px;
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  .order {
+    .order__container {
+      .order__info {
+        .strawberry {
+          .order__form_image {
+            right: 0;
+            top: 27%;
+          }
+        }
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 560px) {
+
+  .macaroons {
+    padding: 100px 0;
+
+    .macaroons__title {
+      font-size: 30px;
+      color: rgb(255, 255, 255);
+      line-height: 1.833;
+      text-align: center;
+      margin-bottom: 122px;
+    }
+
+    .macaroons__container {
+      .macaroons__items {
+        grid-template-columns: 1fr;
+
+        .macaroons__item {
+          &:last-child {
+            margin-bottom: 0;
+          }
+        }
+      }
+    }
+  }
+
+  .main {
+    .main__container {
+      .main__image {
+        &::before {
+          left: 200px;
+        }
+
+        &::after {
+          left: 200px;
+        }
+      }
+    }
+  }
+}
+
+/* 320 - 480 */
+@media screen and (max-width: 480px) {
+
+  .header {
+    .header__container {
+      .header__burger {
+        display: block;
+      }
+
+      .menu {
+        display: none;
+        position: fixed;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        left: 0;
+        margin: 0;
+        background: #000000c9;
+
+        &.open {
+          display: flex;
+          align-items: center;
+          z-index: 5;
+
+          .menu__close {
+            display: block;
+            width: 24px;
+            height: 24px;
+            fill: rgb(164, 107, 0);
+            position: absolute;
+            top: 20px;
+            left: 20px;
+          }
+
+          .menu__list {
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+
+            .menu__item {
+              margin: 15px 0;
+
+              .menu__link {
+                color: #ffefef;
+                font-size: 20px;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .description {
+    padding: 100px 15px 60px 15px;
+
+    .description__container {
+      .description__block {
+        .description__title {
+          font-size: 30px;
+          color: rgb(51, 25, 7);
+          line-height: 1.167;
+          text-align: center;
+        }
+
+        .description__text {
+          margin-bottom: 60px;
+        }
+      }
+    }
+  }
+
+  .adventures {
+    padding-bottom: 100px;
+
+    .adventures__container {
+      .adventures__items {
+        .adventures__item {
+          margin-bottom: 36px;
+        }
+      }
+    }
+  }
+
+  .order {
+    padding: 100px 15px 77px 15px;
+
+    .order__container {
+      justify-content: center;
+
+      .order__picture {
+        display: none;
+      }
+
+      .order__info {
+        text-align: center;
+
+        .order__title {
+          font-size: 30px;
+          color: rgb(51, 25, 7);
+          line-height: 1.167;
+        }
+
+        .order__text {
+          margin-bottom: 36px;
+        }
+      }
+    }
+  }
+
+  .footer {
+    display: none;
+  }
+
+  .footer__double {
+    display: block;
+    padding: 50px 0;
+
+    .footer__container {
+      display: grid;
+      grid-template-columns: 1fr;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+
+      .footer__info {
+        .footer__logo {
+          order: 1;
+          margin-bottom: 40px;
+        }
+      }
+
+      .footer__description {
+        font-size: 12px;
+        font-family: GilroyRegular, sans-serif;
+        color: #e3acb4;
+        order: 4;
+        margin-top: 0;
+      }
+
+      .footer__contact {
+        order: 3;
+        margin-bottom: 40px;
+
+        .footer__contact_text {
+          font-size: 16px;
+          font-family: GilroyBold, sans-serif;
+          color: #fff;
+          font-weight: 700;
+          margin-top: 15px;
+        }
+      }
+
+      .footer__number {
+        order: 2;
+        margin-bottom: 40px;
+
+        .number__link {
+          text-decoration: none;
+          color: #ffffff;
+        }
+      }
+    }
+  }
+
+  .present {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 375px) {
+
+  .main {
+    .main__container {
+      .main__image {
+        &::before {
+          left: 100px;
+        }
+
+        &::after {
+          left: 100px;
+        }
+      }
+    }
+  }
+}
